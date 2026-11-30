@@ -1,0 +1,27 @@
+flowchart TD
+ A[Planned data sources: traffic, weather, AQI, rainfall, elevation, energy]
+ B[Data ingestion and validation]
+ C[Preprocessing and feature engineering]
+ D[(Prepared feature table)]
+ E1[Traffic regression model]
+ E2[AQI regression model]
+ E3[Flood-risk index model]
+ E4[Energy-demand regression model]
+ F[Scenario parameter engine]
+ G[Baseline vs scenario comparison]
+ H[Streamlit dashboard and map]
+ I[Decision-support interpretation]
+ A --> B --> C --> D
+ D --> E1
+ D --> E2
+ D --> E3
+ D --> E4
+ F --> E1
+ F --> E2
+ F --> E3
+ F --> E4
+ E1 --> G
+ E2 --> G
+ E3 --> G
+ E4 --> G
+ G --> H --> I

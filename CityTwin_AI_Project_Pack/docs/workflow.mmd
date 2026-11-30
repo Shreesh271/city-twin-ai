@@ -1,0 +1,11 @@
+flowchart TD
+ A[Select urban zone] --> B[Choose scenario]
+ B --> C[Set scenario parameters]
+ C --> D[Build baseline feature row]
+ C --> E[Build scenario feature row]
+ D --> F[Run four prediction models]
+ E --> F
+ F --> G[Estimate traffic, AQI, flood risk, energy]
+ G --> H[Compare baseline with scenario]
+ H --> I[Visualize metrics, charts and map]
+ I --> J[Review assumptions and limitations]
